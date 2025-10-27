@@ -1,0 +1,7 @@
+import delimited ""
+. encode countryname, gen(country_id)
+. xtset country_id year
+. tabulate incomeclassificationworldbankdef , generate (income_classification_dummies)
+. drop income_classification_dummies1
+reg renewableenergyconsumptionoftota income_classification_dummies2 income_classification_dummies3 income_classification_dummies4 gdpcurrentusnygdpmktpcd adjustedsavingscarbondioxidedama giniindexworldbankestimatesipovg grosssavingsofgdpnygnsictrzs adjustedsavingsparticulateemissi
+. vif
